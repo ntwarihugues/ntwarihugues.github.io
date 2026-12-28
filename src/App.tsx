@@ -402,159 +402,137 @@ function Work() {
           </div>
         </div>
 
-        <div className="work-groups" ref={groups.ref}>
-          <section className="work-group" aria-labelledby="work-rssb">
-            <h3 className="employer-mark" id="work-rssb">
-              RSSB / Ejo Heza
-            </h3>
-            <p className="work-note">
-              Alongside the ongoing roadmap and releases, a few highlights of what I&apos;ve shipped.
+        <div className="work-grid" ref={groups.ref}>
+          <article className="case">
+            <p className="label">Ejo Heza · Dual Account</p>
+            <h3>Dual Account / 30% early withdrawal with PIN-protected withdrawals</h3>
+            <p>
+              Eligible members can open a short-term wallet while long-term savings stay invested.
+              Each pocket has its own investment unit price. Withdrawals lock after failed PIN
+              attempts, then pay out in batches after a 48-hour window with retry-safe processing.
             </p>
-            <div className="work-grid">
-              <article className="case">
-                <p className="label">Ejo Heza · Dual Account</p>
-                <h3>Dual Account / 30% early withdrawal with PIN-protected withdrawals</h3>
-                <p>
-                  Eligible members can open a short-term wallet while long-term savings stay invested.
-                  Each pocket has its own investment unit price. Withdrawals lock after failed PIN
-                  attempts, then pay out in batches after a 48-hour window with retry-safe processing.
-                </p>
-              </article>
+          </article>
 
-              <article className="case">
-                <p className="label">RSSB · savings groups</p>
-                <h3>Saving together, at scheme scale.</h3>
-                <p>
-                  Group setup and bulk declarations helped the scheme see how people save together and
-                  design targeted products.
-                </p>
-                <div className="case-metrics">
-                  <div>
-                    <b>{groupCount}</b>
-                    <span>Active groups</span>
-                  </div>
-                  <div>
-                    <b>RWF 7.1B</b>
-                    <span>Group contributions</span>
-                  </div>
-                  <div>
-                    <b>~9%</b>
-                    <span>Of all contributions</span>
-                  </div>
-                </div>
-              </article>
-
-              <article className="case">
-                <p className="label">RSSB · standing orders</p>
-                <h3>MTN and Airtel collections.</h3>
-                <p>Automated standing orders so saving happens without members lifting a finger.</p>
-                <div className="case-metrics">
-                  <div>
-                    <b>{orders}</b>
-                    <span>Active standing orders</span>
-                  </div>
-                  <div>
-                    <b>RWF 1.29B</b>
-                    <span>Collected</span>
-                  </div>
-                </div>
-              </article>
-
-              <article className="case">
-                <p className="label">RSSB · retirement payouts</p>
-                <h3>More than a single lump sum.</h3>
-                <p>
-                  At age 55, members can take a lump sum, or a partial withdrawal plus monthly
-                  installments, so savings keep earning instead of leaving the scheme in one claim.
-                </p>
-                <div className="case-metrics">
-                  <div>
-                    <b>55</b>
-                    <span>Retirement age</span>
-                  </div>
-                  <div>
-                    <b>Lump sum</b>
-                    <span>Or partial plus installments</span>
-                  </div>
-                </div>
-              </article>
-
-              <article className="case">
-                <p className="label">RSSB · reporting</p>
-                <h3>A dedicated read replica.</h3>
-                <p>
-                  National reporting for country-wide mobilization campaigns moved off the primary
-                  database, keeping savings and withdrawals responsive at peak reporting times.
-                </p>
-                <div className="case-metrics">
-                  <div>
-                    <b>~40%</b>
-                    <span>Primary DB CPU cut</span>
-                  </div>
-                </div>
-              </article>
+          <article className="case">
+            <p className="label">RSSB · savings groups</p>
+            <h3>Saving together, at scheme scale.</h3>
+            <p>
+              Group setup and bulk declarations helped the scheme see how people save together and
+              design targeted products.
+            </p>
+            <div className="case-metrics">
+              <div>
+                <b>{groupCount}</b>
+                <span>Active groups</span>
+              </div>
+              <div>
+                <b>RWF 7.1B</b>
+                <span>Group contributions</span>
+              </div>
+              <div>
+                <b>~9%</b>
+                <span>Of all contributions</span>
+              </div>
             </div>
-          </section>
+          </article>
 
-          <section className="work-group" aria-labelledby="work-tonza">
-            <h3 className="employer-mark" id="work-tonza">
-              Bouletteproof / Tonza Deals
-            </h3>
-            <div className="work-grid">
-              <article className="case">
-                <p className="label">Bouletteproof · Tonza Deals</p>
-                <h3>Campaigns for Australia and New Zealand.</h3>
-                <p>
-                  Customer-facing campaigns and an admin dashboard for prize odds, leads, Klaviyo, Zapier
-                  and CRM systems.
-                </p>
-                <div className="case-metrics">
-                  <div>
-                    <b>82%</b>
-                    <span>Lower retargeting CPC</span>
-                  </div>
-                  <div>
-                    <b>2×</b>
-                    <span>Campaign value</span>
-                  </div>
-                  <div>
-                    <b>$12,000</b>
-                    <span>Client revenue in 14 days</span>
-                  </div>
-                </div>
-              </article>
+          <article className="case">
+            <p className="label">RSSB · standing orders</p>
+            <h3>MTN and Airtel collections.</h3>
+            <p>Automated standing orders so saving happens without members lifting a finger.</p>
+            <div className="case-metrics">
+              <div>
+                <b>{orders}</b>
+                <span>Active standing orders</span>
+              </div>
+              <div>
+                <b>RWF 1.29B</b>
+                <span>Collected</span>
+              </div>
             </div>
-          </section>
+          </article>
 
-          <section className="work-group" aria-labelledby="work-912">
-            <h3 className="employer-mark" id="work-912">
-              Rwanda Build Program / 912Rwanda
-            </h3>
-            <div className="work-grid">
-              <article className="case">
-                <p className="label">Rwanda Build Program · 912Rwanda</p>
-                <h3>National ambulance dispatch data.</h3>
-                <p>
-                  Replaced paper records with real-time tracking, within 30 seconds of the paper record,
-                  and set Kigali&apos;s first emergency response baseline.
-                </p>
-                <div className="case-metrics">
-                  <div>
-                    <b>{journeys}+</b>
-                    <span>Ambulance journeys</span>
-                  </div>
-                  <div>
-                    <b>$3M</b>
-                    <span>Research funding</span>
-                  </div>
-                  <div>
-                    <b>30s</b>
-                    <span>Vs paper records</span>
-                  </div>
-                </div>
-              </article>
+          <article className="case">
+            <p className="label">RSSB · retirement payouts</p>
+            <h3>More than a single lump sum.</h3>
+            <p>
+              At age 55, members can take a lump sum, or a partial withdrawal plus monthly
+              installments, so savings keep earning instead of leaving the scheme in one claim.
+            </p>
+            <div className="case-metrics">
+              <div>
+                <b>55</b>
+                <span>Retirement age</span>
+              </div>
+              <div>
+                <b>Lump sum</b>
+                <span>Or partial plus installments</span>
+              </div>
             </div>
-          </section>
+          </article>
+
+          <article className="case">
+            <p className="label">RSSB · reporting</p>
+            <h3>A dedicated read replica.</h3>
+            <p>
+              Heavy reporting queries were competing with live transactional traffic on the primary
+              PostgreSQL database, driving up CPU and risking member-facing performance. I designed
+              and moved the heavy reports onto a dedicated read replica, routing read-only reporting
+              traffic there. That cut primary DB CPU by about 40%.
+            </p>
+            <div className="case-metrics">
+              <div>
+                <b>~40%</b>
+                <span>Primary DB CPU cut</span>
+              </div>
+            </div>
+          </article>
+
+          <article className="case">
+            <p className="label">Bouletteproof · Tonza Deals</p>
+            <h3>Campaigns for Australia and New Zealand.</h3>
+            <p>
+              Customer-facing campaigns and an admin dashboard for prize odds, leads, Klaviyo, Zapier
+              and CRM systems.
+            </p>
+            <div className="case-metrics">
+              <div>
+                <b>82%</b>
+                <span>Lower retargeting CPC</span>
+              </div>
+              <div>
+                <b>2×</b>
+                <span>Campaign value</span>
+              </div>
+              <div>
+                <b>$12,000</b>
+                <span>Client revenue in 14 days</span>
+              </div>
+            </div>
+          </article>
+
+          <article className="case">
+            <p className="label">Rwanda Build Program · 912Rwanda</p>
+            <h3>National ambulance dispatch data.</h3>
+            <p>
+              Replaced paper records with real-time tracking, within 30 seconds of the paper record,
+              and set Kigali&apos;s first emergency response baseline.
+            </p>
+            <div className="case-metrics">
+              <div>
+                <b>{journeys}+</b>
+                <span>Ambulance journeys</span>
+              </div>
+              <div>
+                <b>$3M</b>
+                <span>Research funding</span>
+              </div>
+              <div>
+                <b>30s</b>
+                <span>Vs paper records</span>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
