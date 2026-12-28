@@ -310,6 +310,9 @@ function Experience() {
                 million members and has processed RWF 81.9 billion in contributions across USSD, web,
                 banks and mobile money.
               </p>
+              <p className="role-note">
+                Alongside the ongoing roadmap and releases, a few highlights of what I&apos;ve shipped.
+              </p>
               <ul>
                 {RSSB_ACHIEVEMENTS.map((item) => (
                   <li key={item.lead}>
@@ -404,6 +407,9 @@ function Work() {
             <h3 className="employer-mark" id="work-rssb">
               RSSB / Ejo Heza
             </h3>
+            <p className="work-note">
+              Alongside the ongoing roadmap and releases, a few highlights of what I&apos;ve shipped.
+            </p>
             <div className="work-grid">
               <article className="case">
                 <p className="label">Ejo Heza · Dual Account</p>

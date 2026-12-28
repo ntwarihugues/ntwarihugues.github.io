@@ -611,6 +611,10 @@ h1 .dot {
   max-width: 68ch;
 }
 
+.role .role-note {
+  color: var(--muted);
+}
+
 .role ul {
   list-style: none;
   margin-top: 18px;
@@ -649,6 +653,12 @@ h1 .dot {
   margin: 0 0 18px;
   font-size: 24px;
   letter-spacing: -0.03em;
+}
+
+.work-note {
+  margin: -8px 0 18px;
+  color: var(--muted);
+  max-width: 68ch;
 }
 
 .panel {
