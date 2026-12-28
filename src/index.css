@@ -644,23 +644,6 @@ h1 .dot {
   font-weight: 560;
 }
 
-.work-groups {
-  display: grid;
-  gap: 52px;
-}
-
-.work-group .employer-mark {
-  margin: 0 0 18px;
-  font-size: 24px;
-  letter-spacing: -0.03em;
-}
-
-.work-note {
-  margin: -8px 0 18px;
-  color: var(--muted);
-  max-width: 68ch;
-}
-
 .panel {
   border: 1px solid var(--line);
   background: var(--bg-elev);
@@ -689,11 +672,6 @@ h1 .dot {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
-}
-
-.work-grid > .case:only-child,
-.work-grid > .case:last-child:nth-child(odd) {
-  grid-column: 1 / -1;
 }
 
 .case {
@@ -1045,7 +1023,6 @@ h1 .dot {
   .hero-layout,
   .section-head,
   .role,
-  .work-grid,
   .stack-grid,
   .contact-panel {
     grid-template-columns: 1fr;
@@ -1053,11 +1030,6 @@ h1 .dot {
 
   .hero-layout > * {
     min-width: 0;
-  }
-
-  .work-grid > .case:only-child,
-  .work-grid > .case:last-child:nth-child(odd) {
-    grid-column: auto;
   }
 
   .hero {
@@ -1106,7 +1078,8 @@ h1 .dot {
     font-size: clamp(48px, 16vw, 72px);
   }
 
-  .pockets {
+  .pockets,
+  .work-grid {
     grid-template-columns: 1fr;
   }
 
