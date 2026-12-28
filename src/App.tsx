@@ -404,7 +404,7 @@ function Work() {
 
         <div className="work-grid" ref={groups.ref}>
           <article className="case">
-            <p className="label">Ejo Heza · Dual Account</p>
+            <p className="label">RSSB · Ejo Heza · Dual Account</p>
             <h3>Dual Account / 30% early withdrawal with PIN-protected withdrawals</h3>
             <p>
               Eligible members can open a short-term wallet while long-term savings stay invested.
@@ -414,7 +414,7 @@ function Work() {
           </article>
 
           <article className="case">
-            <p className="label">RSSB · savings groups</p>
+            <p className="label">RSSB · Ejo Heza · savings groups</p>
             <h3>Saving together, at scheme scale.</h3>
             <p>
               Group setup and bulk declarations helped the scheme see how people save together and
@@ -437,7 +437,7 @@ function Work() {
           </article>
 
           <article className="case">
-            <p className="label">RSSB · standing orders</p>
+            <p className="label">RSSB · Ejo Heza · standing orders</p>
             <h3>MTN and Airtel collections.</h3>
             <p>Automated standing orders so saving happens without members lifting a finger.</p>
             <div className="case-metrics">
@@ -453,7 +453,7 @@ function Work() {
           </article>
 
           <article className="case">
-            <p className="label">RSSB · retirement payouts</p>
+            <p className="label">RSSB · Ejo Heza · retirement payouts</p>
             <h3>More than a single lump sum.</h3>
             <p>
               At age 55, members can take a lump sum, or a partial withdrawal plus monthly
@@ -472,7 +472,7 @@ function Work() {
           </article>
 
           <article className="case">
-            <p className="label">RSSB · reporting</p>
+            <p className="label">RSSB · Ejo Heza · reporting</p>
             <h3>A dedicated read replica.</h3>
             <p>
               Heavy reporting queries were competing with live transactional traffic on the primary
