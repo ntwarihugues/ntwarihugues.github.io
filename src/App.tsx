@@ -181,6 +181,8 @@ export default function App() {
             className="nav-cta"
             href={CONTACT.resume}
             download="NTWARI_Hugues_Resume.pdf"
+            data-goatcounter-click="resume-download"
+            data-goatcounter-title="Resume PDF download"
             aria-label="Download resume"
           >
             <span className="cta-full" aria-hidden="true">
@@ -240,7 +242,13 @@ function Overview() {
               Tech lead and software engineer building fintech and public-sector platforms.
             </p>
             <div className="cta-row fade">
-              <a className="btn primary" href={CONTACT.resume} download="NTWARI_Hugues_Resume.pdf">
+              <a
+                className="btn primary"
+                href={CONTACT.resume}
+                download="NTWARI_Hugues_Resume.pdf"
+                data-goatcounter-click="resume-download"
+                data-goatcounter-title="Resume PDF download"
+              >
                 Download resume <span className="arrow" aria-hidden="true">→</span>
               </a>
               <a className="btn ghost" href="#contact">
@@ -622,15 +630,32 @@ function Contact() {
         <div className="contact-panel">
           <div className="contact-main">
             <p className="label">Email</p>
-            <a className="email" href={`mailto:${CONTACT.email}`}>
+            <a
+              className="email"
+              href={`mailto:${CONTACT.email}`}
+              data-goatcounter-click="contact-email"
+              data-goatcounter-title="Contact email"
+            >
               {CONTACT.email}
             </a>
             <div className="contact-links">
-              <a href={CONTACT.github} target="_blank" rel="noopener noreferrer">
+              <a
+                href={CONTACT.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-goatcounter-click="outbound-github"
+                data-goatcounter-title="GitHub"
+              >
                 <span>GitHub</span>
                 <span className="mono">github.com/ntwarihugues</span>
               </a>
-              <a href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer">
+              <a
+                href={CONTACT.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-goatcounter-click="outbound-linkedin"
+                data-goatcounter-title="LinkedIn"
+              >
                 <span>LinkedIn</span>
                 <span className="mono">hugues-ntwari</span>
               </a>
@@ -647,7 +672,13 @@ function Contact() {
               {CONTACT.location}
             </p>
             <div className="cta-row">
-              <a className="btn primary" href={CONTACT.resume} download="NTWARI_Hugues_Resume.pdf">
+              <a
+                className="btn primary"
+                href={CONTACT.resume}
+                download="NTWARI_Hugues_Resume.pdf"
+                data-goatcounter-click="resume-download"
+                data-goatcounter-title="Resume PDF download"
+              >
                 Download resume <span className="arrow" aria-hidden="true">→</span>
               </a>
             </div>
